@@ -1,0 +1,75 @@
+{
+  "$schema": "lesson-v1",
+  "id": "lesson-unique-id",
+  "title": "Lesson Title",
+  "description": "Brief description of the lesson",
+  "difficulty": "beginner",
+  "duration": 15,
+  "vocabulary": [
+    {
+      "roman": "word",
+      "english": "English meaning",
+      "example": "Example sentence in Roman Urdu"
+    }
+  ],
+  "sentences": [
+    {
+      "roman": "Assalam-o-Alaikum, aap kaise hain?",
+      "english": "Hello, how are you?",
+      "meaning": "A polite greeting",
+      "type": "greeting"
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Subject-Verb Agreement",
+      "explanation": "Explanation of the grammar concept",
+      "examples": [
+        "Main jata hun (I go)",
+        "Woh jate hain (They go)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-1",
+      "type": "fill-in-blank",
+      "question": "Fill in the blank: Main _______ hun",
+      "options": ["khush", "ghumnaak", "thak gaya"],
+      "correct": 0,
+      "explanation": "The correct word is 'khush' which means happy"
+    },
+    {
+      "id": "exercise-2",
+      "type": "multiple-choice",
+      "question": "What does 'Assalam-o-Alaikum' mean?",
+      "options": ["Goodbye", "Peace be upon you", "Thank you", "Please"],
+      "correct": 1,
+      "explanation": "Assalam-o-Alaikum is an Islamic greeting meaning 'Peace be upon you'"
+    },
+    {
+      "id": "exercise-3",
+      "type": "translation",
+      "question": "Translate to Urdu (Roman): 'I am happy'",
+      "acceptableAnswers": ["main khush hun", "main khush hoon"],
+      "explanation": "'Main khush hun' is the correct translation"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "quiz-1",
+      "question": "What is the Urdu (Roman) word for 'beautiful'?",
+      "options": ["khoobsurat", "badsurat", "aam", "khas"],
+      "correct": 0,
+      "explanation": "'Khoobsurat' means beautiful"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "English word",
+      "back": "Roman Urdu word",
+      "type": "vocabulary"
+    }
+  ]
+}

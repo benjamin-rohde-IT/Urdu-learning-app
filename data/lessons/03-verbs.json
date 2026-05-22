@@ -1,0 +1,220 @@
+{
+  "$schema": "lesson-v1",
+  "id": "verbs-03",
+  "title": "Verbs",
+  "description": "Learn common Urdu verbs and how to conjugate them",
+  "difficulty": "beginner",
+  "duration": 25,
+  "vocabulary": [
+    {
+      "roman": "jana",
+      "english": "to go"
+    },
+    {
+      "roman": "ana",
+      "english": "to come"
+    },
+    {
+      "roman": "khana",
+      "english": "to eat"
+    },
+    {
+      "roman": "peena",
+      "english": "to drink"
+    },
+    {
+      "roman": "sona",
+      "english": "to sleep"
+    },
+    {
+      "roman": "kaam karna",
+      "english": "to work"
+    },
+    {
+      "roman": "khailna",
+      "english": "to play"
+    },
+    {
+      "roman": "likhna",
+      "english": "to write"
+    },
+    {
+      "roman": "parhna",
+      "english": "to read"
+    },
+    {
+      "roman": "baat karna",
+      "english": "to speak"
+    }
+  ],
+  "sentences": [
+    {
+      "roman": "Main har din school jata hun.",
+      "english": "I go to school every day.",
+      "meaning": "Regular action",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Woh Lahore se ati hai.",
+      "english": "She comes from Lahore.",
+      "meaning": "Origin statement",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Hum chawal aur sabziyaan khate hain.",
+      "english": "We eat rice and vegetables.",
+      "meaning": "Habitual action",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Kya aap Urdu baat karte hain?",
+      "english": "Do you speak Urdu?",
+      "meaning": "Question about ability",
+      "type": "question"
+    },
+    {
+      "roman": "Bacha sonda hai.",
+      "english": "The child sleeps.",
+      "meaning": "Simple statement",
+      "type": "affirmative"
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Present Tense Conjugation",
+      "explanation": "Urdu verbs conjugate differently based on the subject (I, you, he, she, we, they). The base form is the infinitive (e.g., jana - to go)",
+      "examples": [
+        "Main jata hun (I go - masculine)",
+        "Main jati hun (I go - feminine)",
+        "Aap jate hain (You go - formal/plural)",
+        "Woh jata hai (He goes)",
+        "Woh jati hai (She goes)",
+        "Hum jate hain (We go)"
+      ]
+    },
+    {
+      "topic": "Gender and Number Agreement",
+      "explanation": "Verbs in Urdu change based on gender (masculine/feminine) and number (singular/plural) of the subject",
+      "examples": [
+        "Ladka sota hai (The boy sleeps - masculine)",
+        "Larki soti hai (The girl sleeps - feminine)",
+        "Ladke sote hain (The boys sleep - masculine plural)",
+        "Larkiyaan soti hain (The girls sleep - feminine plural)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "type": "fill-in-blank",
+      "question": "Main har din school _______ hun (I go to school every day)",
+      "options": ["jata", "ata", "khata", "sota"],
+      "correct": 0,
+      "explanation": "'Jata' means to go. 'Main jata hun' = I go"
+    },
+    {
+      "id": "ex-2",
+      "type": "multiple-choice",
+      "question": "What is the infinitive form of 'I go'?",
+      "options": ["jata", "jana", "jaye", "jat"],
+      "correct": 1,
+      "explanation": "'Jana' is the infinitive form meaning 'to go'"
+    },
+    {
+      "id": "ex-3",
+      "type": "translation",
+      "question": "Translate: 'She sleeps' (use feminine form)",
+      "acceptableAnswers": ["woh soti hai", "woh sota hai"],
+      "explanation": "'Woh soti hai' is correct for feminine 'she sleeps'"
+    },
+    {
+      "id": "ex-4",
+      "type": "multiple-choice",
+      "question": "Which verb means 'to eat'?",
+      "options": ["peena", "khana", "parhna", "likhna"],
+      "correct": 1,
+      "explanation": "'Khana' means to eat"
+    },
+    {
+      "id": "ex-5",
+      "type": "fill-in-blank",
+      "question": "Kya aap Urdu _______ hain? (Do you speak Urdu?)",
+      "options": ["khate", "baat karte", "khate", "sote"],
+      "correct": 1,
+      "explanation": "'Baat karte' means speak. The sentence means 'Do you speak Urdu?'"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "question": "Which verb means 'to eat'?",
+      "options": ["peena", "khana", "parhna", "likhna"],
+      "correct": 1,
+      "explanation": "'Khana' means to eat"
+    },
+    {
+      "id": "q-2",
+      "question": "How do you say 'I sleep' (masculine)?",
+      "options": ["Main soti hun", "Main sota hun", "Main sona hun", "Main sote hun"],
+      "correct": 1,
+      "explanation": "'Main sota hun' is the masculine form of 'I sleep'"
+    },
+    {
+      "id": "q-3",
+      "question": "Complete: Main har din school _______",
+      "options": ["ata hun", "jata hun", "khata hun", "sota hun"],
+      "correct": 1,
+      "explanation": "'Jata hun' means 'I go'. The sentence means 'I go to school every day'"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "to go",
+      "back": "jana",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-2",
+      "front": "to come",
+      "back": "ana",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-3",
+      "front": "to eat",
+      "back": "khana",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-4",
+      "front": "to sleep",
+      "back": "sona",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-5",
+      "front": "to read",
+      "back": "parhna",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-6",
+      "front": "to write",
+      "back": "likhna",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-7",
+      "front": "to speak",
+      "back": "baat karna",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-8",
+      "front": "to drink",
+      "back": "peena",
+      "type": "vocabulary"
+    }
+  ]
+}

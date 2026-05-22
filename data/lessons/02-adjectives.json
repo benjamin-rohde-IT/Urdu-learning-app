@@ -1,0 +1,215 @@
+{
+  "$schema": "lesson-v1",
+  "id": "adjectives-02",
+  "title": "Adjectives",
+  "description": "Learn common Urdu adjectives to describe people, places, and things",
+  "difficulty": "beginner",
+  "duration": 20,
+  "vocabulary": [
+    {
+      "roman": "khubsurat",
+      "english": "beautiful"
+    },
+    {
+      "roman": "badsurat",
+      "english": "ugly"
+    },
+    {
+      "roman": "bara",
+      "english": "big"
+    },
+    {
+      "roman": "chhota",
+      "english": "small"
+    },
+    {
+      "roman": "acha",
+      "english": "good"
+    },
+    {
+      "roman": "bura",
+      "english": "bad"
+    },
+    {
+      "roman": "garam",
+      "english": "hot"
+    },
+    {
+      "roman": "sard",
+      "english": "cold"
+    },
+    {
+      "roman": "teez",
+      "english": "fast"
+    },
+    {
+      "roman": "sast",
+      "english": "slow"
+    }
+  ],
+  "sentences": [
+    {
+      "roman": "Yeh ek khubsurat ghar hai.",
+      "english": "This is a beautiful house.",
+      "meaning": "Describing a house",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Gaadi bari aur laal hai.",
+      "english": "The car is big and red.",
+      "meaning": "Using multiple adjectives",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Khana garam aur acha hai.",
+      "english": "The food is hot and good.",
+      "meaning": "Describing food",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Kya aaj mausam sard hai?",
+      "english": "Is the weather cold today?",
+      "meaning": "Asking about weather",
+      "type": "question"
+    },
+    {
+      "roman": "Yeh ek chhota shahar hai.",
+      "english": "This is a small city.",
+      "meaning": "Simple description",
+      "type": "affirmative"
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Adjective Agreement",
+      "explanation": "Urdu adjectives change form based on gender and number. Masculine and feminine nouns use different forms",
+      "examples": [
+        "Bara ghar (big house - feminine)",
+        "Bari kitaab (big book - masculine)",
+        "Khubsurat larki (beautiful girl)"
+      ]
+    },
+    {
+      "topic": "Multiple Adjectives",
+      "explanation": "When using multiple adjectives, connect them with 'aur' (and)",
+      "examples": [
+        "Khubsurat aur bara (beautiful and big)",
+        "Acha aur sasta (good and cheap)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "type": "fill-in-blank",
+      "question": "Yeh ek _______ ghar hai (This is a beautiful house)",
+      "options": ["khubsurat", "badsurat", "sast", "sard"],
+      "correct": 0,
+      "explanation": "'Khubsurat' means beautiful"
+    },
+    {
+      "id": "ex-2",
+      "type": "multiple-choice",
+      "question": "Which word means 'small' in Urdu?",
+      "options": ["bara", "chhota", "sast", "bura"],
+      "correct": 1,
+      "explanation": "'Chhota' means small"
+    },
+    {
+      "id": "ex-3",
+      "type": "translation",
+      "question": "Translate: 'The food is good and hot'",
+      "acceptableAnswers": ["khana acha aur garam hai", "khana garam aur acha hai"],
+      "explanation": "'Khana acha aur garam hai' or 'Khana garam aur acha hai'"
+    },
+    {
+      "id": "ex-4",
+      "type": "multiple-choice",
+      "question": "What is the opposite of 'bura' (bad)?",
+      "options": ["sard", "acha", "garam", "chhota"],
+      "correct": 1,
+      "explanation": "'Acha' (good) is the opposite of 'bura' (bad)"
+    },
+    {
+      "id": "ex-5",
+      "type": "fill-in-blank",
+      "question": "Gaadi _______ aur teez hai (The car is big and fast)",
+      "options": ["chhota", "bara", "sast", "sard"],
+      "correct": 1,
+      "explanation": "'Bara' means big"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "question": "What does 'acha' mean?",
+      "options": ["bad", "good", "cold", "fast"],
+      "correct": 1,
+      "explanation": "'Acha' means good"
+    },
+    {
+      "id": "q-2",
+      "question": "How do you say 'big and beautiful' in Urdu?",
+      "options": ["bara aur khubsurat", "sard aur bura", "teez aur sast", "chhota aur badsurat"],
+      "correct": 0,
+      "explanation": "'Bara aur khubsurat' means big and beautiful"
+    },
+    {
+      "id": "q-3",
+      "question": "Which word means 'hot'?",
+      "options": ["sard", "garam", "teez", "sast"],
+      "correct": 1,
+      "explanation": "'Garam' means hot"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "beautiful",
+      "back": "khubsurat",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-2",
+      "front": "big",
+      "back": "bara",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-3",
+      "front": "small",
+      "back": "chhota",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-4",
+      "front": "good",
+      "back": "acha",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-5",
+      "front": "bad",
+      "back": "bura",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-6",
+      "front": "hot",
+      "back": "garam",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-7",
+      "front": "cold",
+      "back": "sard",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-8",
+      "front": "fast",
+      "back": "teez",
+      "type": "vocabulary"
+    }
+  ]
+}

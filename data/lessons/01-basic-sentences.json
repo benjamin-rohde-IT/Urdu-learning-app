@@ -1,0 +1,202 @@
+{
+  "$schema": "lesson-v1",
+  "id": "basic-sentences-01",
+  "title": "Basic Sentences",
+  "description": "Learn fundamental Urdu sentences for everyday communication",
+  "difficulty": "beginner",
+  "duration": 20,
+  "vocabulary": [
+    {
+      "roman": "main",
+      "english": "I"
+    },
+    {
+      "roman": "aap",
+      "english": "you (formal)"
+    },
+    {
+      "roman": "hun",
+      "english": "am"
+    },
+    {
+      "roman": "hai",
+      "english": "is"
+    },
+    {
+      "roman": "khush",
+      "english": "happy"
+    },
+    {
+      "roman": "talib-e-ilm",
+      "english": "student"
+    },
+    {
+      "roman": "naam",
+      "english": "name"
+    },
+    {
+      "roman": "ghar",
+      "english": "house"
+    }
+  ],
+  "sentences": [
+    {
+      "roman": "Main khush hun.",
+      "english": "I am happy.",
+      "meaning": "A simple affirmative statement",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Aap ek talib-e-ilm hain.",
+      "english": "You are a student.",
+      "meaning": "Describing someone's status",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Aap ka naam kya hai?",
+      "english": "What is your name?",
+      "meaning": "A basic question",
+      "type": "question"
+    },
+    {
+      "roman": "Mera naam Ahmad hai.",
+      "english": "My name is Ahmad.",
+      "meaning": "Introducing yourself",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Yeh ek khubsurat ghar hai.",
+      "english": "This is a beautiful house.",
+      "meaning": "Describing a place",
+      "type": "affirmative"
+    },
+    {
+      "roman": "Assalam-o-Alaikum",
+      "english": "Peace be upon you (greeting)",
+      "meaning": "Islamic greeting",
+      "type": "greeting"
+    }
+  ],
+  "grammar": [
+    {
+      "topic": "Subject-Verb Agreement",
+      "explanation": "In Urdu, verbs change based on the subject. 'Main' (I) uses 'hun', while 'Aap/Woh' (you/he/she) uses 'hain' or 'hai'",
+      "examples": [
+        "Main khush hun (I am happy)",
+        "Aap khush hain (You are happy)",
+        "Woh khush hai (He/She is happy)"
+      ]
+    },
+    {
+      "topic": "Possession",
+      "explanation": "To show possession in Urdu, add 'ka' for masculine nouns and 'ki' for feminine nouns",
+      "examples": [
+        "Mera naam (My name)",
+        "Aapka naam (Your name)",
+        "Woh ka ghar (His/Her house)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "type": "fill-in-blank",
+      "question": "Main _______ hun (I am happy)",
+      "options": ["khush", "ghumnaak", "thak gaya"],
+      "correct": 0,
+      "explanation": "'Khush' means happy"
+    },
+    {
+      "id": "ex-2",
+      "type": "multiple-choice",
+      "question": "How do you say 'What is your name?' in Urdu?",
+      "options": ["Aap khush hain?", "Aapka naam kya hai?", "Main talib-e-ilm hun", "Mera naam Ahmad hai"],
+      "correct": 1,
+      "explanation": "'Aapka naam kya hai?' is the correct way to ask someone's name"
+    },
+    {
+      "id": "ex-3",
+      "type": "translation",
+      "question": "Translate to Roman Urdu: 'I am a student'",
+      "acceptableAnswers": ["main talib-e-ilm hun", "main student hun"],
+      "explanation": "'Main talib-e-ilm hun' is the correct translation"
+    },
+    {
+      "id": "ex-4",
+      "type": "fill-in-blank",
+      "question": "Mera _______ Ahmad hai (My name is Ahmad)",
+      "options": ["naam", "ghar", "kam", "dost"],
+      "correct": 0,
+      "explanation": "'Naam' means name"
+    },
+    {
+      "id": "ex-5",
+      "type": "multiple-choice",
+      "question": "What does 'Assalam-o-Alaikum' mean?",
+      "options": ["Goodbye", "Peace be upon you", "Thank you", "How are you?"],
+      "correct": 1,
+      "explanation": "'Assalam-o-Alaikum' is an Islamic greeting meaning 'Peace be upon you'"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "question": "Complete: Aapka naam _______?",
+      "options": ["hai", "hun", "kya", "kaise"],
+      "correct": 2,
+      "explanation": "'Kya' means 'what' in questions"
+    },
+    {
+      "id": "q-2",
+      "question": "Which is the correct greeting?",
+      "options": ["Assalam-o-Alaikum", "Khuda hafiz", "Shukriya"],
+      "correct": 0,
+      "explanation": "'Assalam-o-Alaikum' is the most common greeting"
+    },
+    {
+      "id": "q-3",
+      "question": "How do you say 'I am' in Urdu?",
+      "options": ["Main hun", "Aap hun", "Woh hai", "Hum hain"],
+      "correct": 0,
+      "explanation": "'Main hun' means 'I am'"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-1",
+      "front": "I am",
+      "back": "Main hun",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-2",
+      "front": "You are (formal)",
+      "back": "Aap hain",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-3",
+      "front": "What is your name?",
+      "back": "Aapka naam kya hai?",
+      "type": "phrase"
+    },
+    {
+      "id": "card-4",
+      "front": "My name is",
+      "back": "Mera naam",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-5",
+      "front": "Happy",
+      "back": "Khush",
+      "type": "vocabulary"
+    },
+    {
+      "id": "card-6",
+      "front": "Student",
+      "back": "Talib-e-ilm",
+      "type": "vocabulary"
+    }
+  ]
+}
