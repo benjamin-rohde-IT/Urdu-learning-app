@@ -37,9 +37,17 @@ async function loadLessons() {
   }
 }
 
+// Highlight the active top-nav view
+function setActiveNav(view) {
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.classList.toggle('active', link.dataset.view === view);
+  });
+}
+
 // Render the lesson selector page
 function renderLessonSelector() {
   const container = document.getElementById('app-container');
+  setActiveNav('lessons');
 
   if (lessons.length === 0) {
     container.innerHTML = `
@@ -53,6 +61,25 @@ function renderLessonSelector() {
   }
 
   container.innerHTML = `
+    <section class="script-feature" onclick="showScript()" role="button" tabindex="0">
+      <div class="script-feature-body">
+        <span class="script-feature-eyebrow">New exercise</span>
+        <h2>🔤 Urdu Script</h2>
+        <p>Learn to read and write Urdu. All 39 letters as flashcards, grouped by shape family, with every positional form and an example word.</p>
+        <div class="script-feature-meta">
+          <span>39 flashcards</span>
+          <span>·</span>
+          <span>progress saved</span>
+          <span>·</span>
+          <span>recognition drill</span>
+        </div>
+        <button class="btn-start script-feature-btn">Open Alphabet Cards →</button>
+      </div>
+      <div class="script-feature-letters" dir="rtl" lang="ur" aria-hidden="true">
+        <span>ا</span><span>ب</span><span>ج</span><span>د</span><span>س</span><span>ع</span><span>م</span><span>ی</span>
+      </div>
+    </section>
+
     <section class="lessons-section">
       <h2 class="section-title">📚 Available Lessons</h2>
       <div class="lessons-grid">

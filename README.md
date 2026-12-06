@@ -12,6 +12,7 @@ A static, fully self-contained Urdu learning website with lessons, exercises, qu
 - ✏️ **Interactive Exercises** - Fill-in-the-blank, multiple choice, and translation (all on one page)
 - 🎯 **Quizzes** - Test your knowledge with instant feedback
 - 🎴 **Flashcards** - Interactive flip-card system for memorization
+- 🔤 **Urdu Script Exercise** - All 39 letters of the Urdu alphabet as flashcards, grouped into shape families, with every positional form and progress saved locally
 - 🎨 **Modern Design** - Clean, contemporary UI with smooth animations
 - 📱 **Responsive Design** - Works on desktop, tablet, and mobile
 - 🌐 **No Backend Required** - Pure HTML, CSS, JavaScript, and JSON
@@ -28,13 +29,16 @@ Urdu-learning-app/
 │   │   ├── 02-adjectives.json
 │   │   ├── 03-verbs.json
 │   │   └── [add more lessons here]
+│   ├── script/
+│   │   └── urdu-alphabet.json # All 39 letters of the alphabet
 │   └── templates/
 │       └── lesson-template.json # JSON schema template
 ├── assets/
 │   ├── css/
 │   │   └── style.css          # Main stylesheet
 │   ├── js/
-│   │   └── app.js             # Main JavaScript application
+│   │   ├── app.js             # Main JavaScript application (lessons)
+│   │   └── script.js          # Urdu Script exercise (alphabet, flashcards, drill)
 │   └── images/                # Optional: images for lessons
 └── README.md                  # This file
 ```
@@ -197,6 +201,50 @@ The new lesson will automatically appear in the lesson selector!
 }
 ```
 
+## Urdu Script Exercise
+
+The site also teaches the script itself — the one thing the JSON lessons cannot, because they are
+Roman-transliteration only.
+
+Open **🔤 Urdu Script** in the top nav, or the featured card on the lessons page. It has three modes:
+
+| Mode | What it does |
+| --- | --- |
+| **Alphabet** | All 39 letters grouped into 16 shape families (beh family, jeems, daals, seens, …). Tap a letter for its name, sound, four positional forms and an example word. |
+| **Flashcards** | One card per letter. Front = the letter, back = name, sound, isolated/initial/medial/final forms and an example word. Arrow keys move, space flips, and "Mark as known" saves progress in `localStorage`. Filter to *Not yet known* for a drilling session. |
+| **Drill** | Shows a letter's name and sound, you pick it from four options — distractors come from the same shape family first, so you learn to tell ب from پ from ت. |
+
+### Alphabet data format
+
+Letters live in `data/script/urdu-alphabet.json`:
+
+```json
+{
+  "families": [
+    { "id": "beh", "title": "The Bowls — Beh family", "urdu": "ب پ ت ٹ ث", "summary": "One tooth-shaped body, told apart only by dots…" }
+  ],
+  "letters": [
+    {
+      "id": "beh",
+      "char": "ب",
+      "name": "بے",
+      "nameRoman": "be",
+      "sound": "b",
+      "ipa": "b",
+      "family": "beh",
+      "forms": { "isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب" },
+      "example": { "word": "بکری", "roman": "bakrī", "meaning": "goat" },
+      "tip": "The default body shape of Urdu."
+    }
+  ]
+}
+```
+
+- `forms` uses a tatweel (`ـ`, U+0640) on the joining side, so forms render correctly in any font.
+- Use `null` for a form the letter does not have (e.g. `ں` and `ے` are word-final only, `ء` has no joined forms) — the UI shows *n/a*.
+- `family` must match an `id` in `families`; letters are rendered in file order.
+- Type a letter's name field in Urdu and it gets the Urdu font automatically, including inline mentions inside `summary` and `tip`.
+
 ## Using with AI Content Generation
 
 The JSON structure is designed to work seamlessly with AI content generation:
@@ -290,6 +338,8 @@ Then visit: http://localhost:8000
    - Learn: khubsurat, bara, acha, garam, teez, etc.
 
 3. **Verbs** - Action words and conjugation (Roman transliteration)
+
+Plus the **Urdu Script** exercise outside the lesson system: 39 letter flashcards, 16 shape families, recognition drill.
    - Learn: jana, ana, khana, sona, parhna, likhna, etc.
 
 ## Tips for Content Creators

@@ -1,0 +1,575 @@
+{
+  "$schema": "script-alphabet-v1",
+  "id": "urdu-script",
+  "title": "Urdu Script",
+  "titleUrdu": "اردو حروفِ تہجی",
+  "description": "All 39 letters of the Urdu alphabet, grouped by shape family and with every positional form.",
+  "families": [
+    {
+      "id": "alif",
+      "title": "The Alif",
+      "urdu": "الف",
+      "summary": "A plain vertical stroke. It joins to the letter before it, never to the one after."
+    },
+    {
+      "id": "beh",
+      "title": "The Bowls — Beh family",
+      "urdu": "ب پ ت ٹ ث",
+      "summary": "One tooth-shaped body, told apart only by dots: ب one below, پ three below, ت two above, ٹ two above plus a small ط, ث three above."
+    },
+    {
+      "id": "jeem",
+      "title": "The Jeems",
+      "urdu": "ج چ ح خ",
+      "summary": "One hook-and-tail body: ج one dot below, چ three below, ح no dots, خ one dot above."
+    },
+    {
+      "id": "daal",
+      "title": "The Daals — non-joining",
+      "urdu": "د ڈ ذ",
+      "summary": "Nothing attaches to their left. ڈ carries a small ط above; ذ has one dot above."
+    },
+    {
+      "id": "reh",
+      "title": "The Rehs — non-joining",
+      "urdu": "ر ڑ ز ژ",
+      "summary": "Also non-joining. ڑ has a small ط above, ز one dot, ژ three dots."
+    },
+    {
+      "id": "seen",
+      "title": "The Seens — three teeth",
+      "urdu": "س ش ص ض",
+      "summary": "س plain, ش three dots above, ص the same shape closed into a loop, ض ص with one dot above."
+    },
+    {
+      "id": "twa",
+      "title": "The Twas and Ains",
+      "urdu": "ط ظ ع غ",
+      "summary": "Tall empty loops and open 'eye' shapes: ط plain, ظ one dot above, ع and غ the ains (غ one dot above)."
+    },
+    {
+      "id": "feh",
+      "title": "The Fehs — loop with dots",
+      "urdu": "ف ق",
+      "summary": "One loop over a tail: ف one dot above, ق two dots above."
+    },
+    {
+      "id": "kaaf",
+      "title": "The Kafs",
+      "urdu": "ک گ",
+      "summary": "ک sword-stroke with a small dash inside; گ same with an extra stroke on top."
+    },
+    {
+      "id": "laam",
+      "title": "Laam",
+      "urdu": "ل",
+      "summary": "A tall hook — pairs with alif as لا (lā)."
+    },
+    {
+      "id": "meem",
+      "title": "Meem",
+      "urdu": "م",
+      "summary": "A small circle with a tail going down."
+    },
+    {
+      "id": "noon",
+      "title": "The Noons",
+      "urdu": "ن ں",
+      "summary": "ن one dot above; ں (noon ghunna) is the same bowl without a dot, nasalising the vowel — word-final only."
+    },
+    {
+      "id": "wao",
+      "title": "Vao",
+      "urdu": "و",
+      "summary": "A loop with a tail; non-joining; does double duty as the vowels ū and ō."
+    },
+    {
+      "id": "heh",
+      "title": "The Hehs",
+      "urdu": "ہ ھ",
+      "summary": "ہ is the ordinary h. ھ (do-chashmi he) is a pure aspiration mark, used after another consonant in بھ تھ کھ گھ and friends."
+    },
+    {
+      "id": "hamza",
+      "title": "Hamza",
+      "urdu": "ء",
+      "summary": "The glottal stop — a separate small sign that rides on ا و ی, giving أ ؤ ئ."
+    },
+    {
+      "id": "yeh",
+      "title": "The Yehs",
+      "urdu": "ی ے",
+      "summary": "ی (choti ye) joins both ways and is y / long ī. ے (bari ye) only ever ends a word, for final ē / ai."
+    }
+  ],
+  "letters": [
+    {
+      "id": "alif",
+      "char": "ا",
+      "name": "الف",
+      "nameRoman": "alif",
+      "sound": "ā",
+      "ipa": "aː",
+      "family": "alif",
+      "forms": { "isolated": "ا", "initial": "ا", "medial": "ـا", "final": "ـا" },
+      "example": { "word": "انار", "roman": "anār", "meaning": "pomegranate" },
+      "tip": "The long 'a' of 'father'. It never joins forward, so it looks identical at the start of a word and in the middle."
+    },
+    {
+      "id": "beh",
+      "char": "ب",
+      "name": "بے",
+      "nameRoman": "be",
+      "sound": "b",
+      "ipa": "b",
+      "family": "beh",
+      "forms": { "isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب" },
+      "example": { "word": "بکری", "roman": "bakrī", "meaning": "goat" },
+      "tip": "The default body shape of Urdu. Everything in this family is ب with dots moved around."
+    },
+    {
+      "id": "peh",
+      "char": "پ",
+      "name": "پے",
+      "nameRoman": "pe",
+      "sound": "p",
+      "ipa": "p",
+      "family": "beh",
+      "forms": { "isolated": "پ", "initial": "پـ", "medial": "ـپـ", "final": "ـپ" },
+      "example": { "word": "پانی", "roman": "pānī", "meaning": "water" },
+      "tip": "Three dots below turn b into p — Urdu's own addition to the Arabic alphabet."
+    },
+    {
+      "id": "teh",
+      "char": "ت",
+      "name": "تے",
+      "nameRoman": "te",
+      "sound": "t",
+      "ipa": "t̪",
+      "family": "beh",
+      "forms": { "isolated": "ت", "initial": "تـ", "medial": "ـتـ", "final": "ـت" },
+      "example": { "word": "تارا", "roman": "tārā", "meaning": "star" },
+      "tip": "A soft dental t — tongue flat against the back of the upper teeth, like Spanish or Italian t."
+    },
+    {
+      "id": "tteh",
+      "char": "ٹ",
+      "name": "ٹے",
+      "nameRoman": "ṭe",
+      "sound": "ṭ",
+      "ipa": "ʈ",
+      "family": "beh",
+      "forms": { "isolated": "ٹ", "initial": "ٹـ", "medial": "ـٹـ", "final": "ـٹ" },
+      "example": { "word": "ٹماٹر", "roman": "ṭamāṭar", "meaning": "tomato" },
+      "tip": "A retroflex t — tongue curled back. ت is dental, ٹ is retroflex: they are different letters, not variants."
+    },
+    {
+      "id": "seh",
+      "char": "ث",
+      "name": "ثے",
+      "nameRoman": "se",
+      "sound": "s",
+      "ipa": "s",
+      "family": "beh",
+      "forms": { "isolated": "ث", "initial": "ثـ", "medial": "ـثـ", "final": "ـث" },
+      "example": { "word": "ثواب", "roman": "sawāb", "meaning": "reward, merit" },
+      "tip": "Pronounced exactly like س — a spelling fossil from Arabic, mostly in loanwords."
+    },
+    {
+      "id": "jeem",
+      "char": "ج",
+      "name": "جیم",
+      "nameRoman": "jīm",
+      "sound": "j",
+      "ipa": "dʒ",
+      "family": "jeem",
+      "forms": { "isolated": "ج", "initial": "جـ", "medial": "ـجـ", "final": "ـج" },
+      "example": { "word": "جہاز", "roman": "jahāz", "meaning": "ship, aeroplane" },
+      "tip": "One dot below the bowl. The whole jeem family hangs off this shape."
+    },
+    {
+      "id": "cheh",
+      "char": "چ",
+      "name": "چے",
+      "nameRoman": "che",
+      "sound": "ch",
+      "ipa": "tʃ",
+      "family": "jeem",
+      "forms": { "isolated": "چ", "initial": "چـ", "medial": "ـچـ", "final": "ـچ" },
+      "example": { "word": "چائے", "roman": "chāy", "meaning": "tea" },
+      "tip": "Three dots below the jeem = ch, as in چائے (chāy)."
+    },
+    {
+      "id": "heh-bare",
+      "char": "ح",
+      "name": "حے",
+      "nameRoman": "he (ḥā)",
+      "sound": "ḥ",
+      "ipa": "h",
+      "family": "jeem",
+      "forms": { "isolated": "ح", "initial": "حـ", "medial": "ـحـ", "final": "ـح" },
+      "example": { "word": "حال", "roman": "ḥāl", "meaning": "state, condition" },
+      "tip": "No dots. A breathy h pushed from the throat — softer and deeper than ہ. Called chhoṭī he to tell it apart from ہ."
+    },
+    {
+      "id": "kheh",
+      "char": "خ",
+      "name": "خے",
+      "nameRoman": "khe",
+      "sound": "kh",
+      "ipa": "x",
+      "family": "jeem",
+      "forms": { "isolated": "خ", "initial": "خـ", "medial": "ـخـ", "final": "ـخ" },
+      "example": { "word": "خوب", "roman": "khūb", "meaning": "good, fine" },
+      "tip": "One dot above the jeem. The raspy 'ch' of Scottish loch or German Bach."
+    },
+    {
+      "id": "daal",
+      "char": "د",
+      "name": "دال",
+      "nameRoman": "dāl",
+      "sound": "d",
+      "ipa": "d̪",
+      "family": "daal",
+      "forms": { "isolated": "د", "initial": "د", "medial": "ـد", "final": "ـد" },
+      "example": { "word": "دل", "roman": "dil", "meaning": "heart" },
+      "tip": "Non-joining: a word never continues to its left. Dental d, like ت."
+    },
+    {
+      "id": "ddaal",
+      "char": "ڈ",
+      "name": "ڈال",
+      "nameRoman": "ḍāl",
+      "sound": "ḍ",
+      "ipa": "ɖ",
+      "family": "daal",
+      "forms": { "isolated": "ڈ", "initial": "ڈ", "medial": "ـڈ", "final": "ـڈ" },
+      "example": { "word": "ڈاک", "roman": "ḍāk", "meaning": "post, mail" },
+      "tip": "Retroflex d (tongue curled back). The small ط above is the marker for every retroflex letter."
+    },
+    {
+      "id": "zaal",
+      "char": "ذ",
+      "name": "ذال",
+      "nameRoman": "zāl",
+      "sound": "z",
+      "ipa": "z",
+      "family": "daal",
+      "forms": { "isolated": "ذ", "initial": "ذ", "medial": "ـذ", "final": "ـذ" },
+      "example": { "word": "ذہین", "roman": "zahīn", "meaning": "intelligent" },
+      "tip": "Sounds exactly like ز — an Arabic spelling, no difference in pronunciation."
+    },
+    {
+      "id": "reh",
+      "char": "ر",
+      "name": "رے",
+      "nameRoman": "re",
+      "sound": "r",
+      "ipa": "ɾ",
+      "family": "reh",
+      "forms": { "isolated": "ر", "initial": "ر", "medial": "ـر", "final": "ـر" },
+      "example": { "word": "راستہ", "roman": "rāstah", "meaning": "road, way" },
+      "tip": "A light tap of the tongue, like a Spanish single r. Non-joining."
+    },
+    {
+      "id": "rreh",
+      "char": "ڑ",
+      "name": "ڑے",
+      "nameRoman": "ṛe",
+      "sound": "ṛ",
+      "ipa": "ɽ",
+      "family": "reh",
+      "forms": { "isolated": "ڑ", "initial": "ڑ", "medial": "ـڑ", "final": "ـڑ" },
+      "example": { "word": "بڑا", "roman": "baṛā", "meaning": "big" },
+      "tip": "The retroflex flap — a hard flicked r that changes meaning: بڑا (big) vs برا (bad)."
+    },
+    {
+      "id": "zeh",
+      "char": "ز",
+      "name": "زے",
+      "nameRoman": "ze",
+      "sound": "z",
+      "ipa": "z",
+      "family": "reh",
+      "forms": { "isolated": "ز", "initial": "ز", "medial": "ـز", "final": "ـز" },
+      "example": { "word": "زمین", "roman": "zamīn", "meaning": "earth, ground" },
+      "tip": "Voiced s — the z of 'zoo'. One dot above ر."
+    },
+    {
+      "id": "zheh",
+      "char": "ژ",
+      "name": "ژے",
+      "nameRoman": "zhe",
+      "sound": "zh",
+      "ipa": "ʒ",
+      "family": "reh",
+      "forms": { "isolated": "ژ", "initial": "ژ", "medial": "ـژ", "final": "ـژ" },
+      "example": { "word": "ژالہ", "roman": "zhālah", "meaning": "hail" },
+      "tip": "The s in 'measure' — three dots above ر. Rare, almost only in Persian loans."
+    },
+    {
+      "id": "seen",
+      "char": "س",
+      "name": "سین",
+      "nameRoman": "sīn",
+      "sound": "s",
+      "ipa": "s",
+      "family": "seen",
+      "forms": { "isolated": "س", "initial": "سـ", "medial": "ـسـ", "final": "ـس" },
+      "example": { "word": "سیب", "roman": "seb", "meaning": "apple" },
+      "tip": "Three teeth and a bowl. The teeth disappear in handwriting — a smooth baseline remains."
+    },
+    {
+      "id": "sheen",
+      "char": "ش",
+      "name": "شین",
+      "nameRoman": "shīn",
+      "sound": "sh",
+      "ipa": "ʃ",
+      "family": "seen",
+      "forms": { "isolated": "ش", "initial": "شـ", "medial": "ـشـ", "final": "ـش" },
+      "example": { "word": "شہر", "roman": "shahr", "meaning": "city" },
+      "tip": "Three dots above the seen = sh."
+    },
+    {
+      "id": "swaad",
+      "char": "ص",
+      "name": "صاد",
+      "nameRoman": "ṣwād",
+      "sound": "ṣ",
+      "ipa": "sˤ",
+      "family": "seen",
+      "forms": { "isolated": "ص", "initial": "صـ", "medial": "ـصـ", "final": "ـص" },
+      "example": { "word": "صبح", "roman": "ṣubḥ", "meaning": "morning" },
+      "tip": "A heavier, 'darker' s — the tongue pulls back. Same sound as س for most learners."
+    },
+    {
+      "id": "zwaad",
+      "char": "ض",
+      "name": "ضاد",
+      "nameRoman": "ẓwād",
+      "sound": "ẓ",
+      "ipa": "zˤ",
+      "family": "seen",
+      "forms": { "isolated": "ض", "initial": "ضـ", "medial": "ـضـ", "final": "ـض" },
+      "example": { "word": "ضرورت", "roman": "ẓarūrat", "meaning": "need, necessity" },
+      "tip": "ص with one dot above — the emphatic z."
+    },
+    {
+      "id": "tweh",
+      "char": "ط",
+      "name": "طوے",
+      "nameRoman": "ṭo'e",
+      "sound": "ṭ",
+      "ipa": "tˤ",
+      "family": "twa",
+      "forms": { "isolated": "ط", "initial": "طـ", "medial": "ـطـ", "final": "ـط" },
+      "example": { "word": "طرف", "roman": "ṭaraf", "meaning": "side, direction" },
+      "tip": "Emphatic t — no dots, tall upright loop. This small ط is also the retroflex marker in ٹ ڈ ڑ."
+    },
+    {
+      "id": "zweh",
+      "char": "ظ",
+      "name": "ظوے",
+      "nameRoman": "ẓo'e",
+      "sound": "ẓ",
+      "ipa": "zˤ",
+      "family": "twa",
+      "forms": { "isolated": "ظ", "initial": "ظـ", "medial": "ـظـ", "final": "ـظ" },
+      "example": { "word": "ظلم", "roman": "ẓulm", "meaning": "injustice, cruelty" },
+      "tip": "ط plus one dot above — emphatic z."
+    },
+    {
+      "id": "ain",
+      "char": "ع",
+      "name": "عین",
+      "nameRoman": "'ain",
+      "sound": "ʿ",
+      "ipa": "ʕ",
+      "family": "twa",
+      "forms": { "isolated": "ع", "initial": "عـ", "medial": "ـعـ", "final": "ـع" },
+      "example": { "word": "علم", "roman": "ʿilm", "meaning": "knowledge" },
+      "tip": "A vowel squeezed from the throat. Many speakers just carry the vowel; you must still write the letter."
+    },
+    {
+      "id": "ghain",
+      "char": "غ",
+      "name": "غین",
+      "nameRoman": "ghain",
+      "sound": "gh",
+      "ipa": "ɣ",
+      "family": "twa",
+      "forms": { "isolated": "غ", "initial": "غـ", "medial": "ـغـ", "final": "ـغ" },
+      "example": { "word": "غزل", "roman": "ghazal", "meaning": "ghazal (poem form)" },
+      "tip": "ع with one dot above — a gargled g, close to French r."
+    },
+    {
+      "id": "feh",
+      "char": "ف",
+      "name": "فے",
+      "nameRoman": "fe",
+      "sound": "f",
+      "ipa": "f",
+      "family": "feh",
+      "forms": { "isolated": "ف", "initial": "فـ", "medial": "ـفـ", "final": "ـف" },
+      "example": { "word": "فیل", "roman": "fīl", "meaning": "elephant" },
+      "tip": "One dot above the loop. Urdu often writes p as پ, but ف stays f."
+    },
+    {
+      "id": "qaaf",
+      "char": "ق",
+      "name": "قاف",
+      "nameRoman": "qāf",
+      "sound": "q",
+      "ipa": "q",
+      "family": "feh",
+      "forms": { "isolated": "ق", "initial": "قـ", "medial": "ـقـ", "final": "ـق" },
+      "example": { "word": "قلم", "roman": "qalam", "meaning": "pen" },
+      "tip": "Two dots above — a k made far back in the throat. Many Urdu speakers merge it with ک."
+    },
+    {
+      "id": "kaaf",
+      "char": "ک",
+      "name": "کاف",
+      "nameRoman": "kāf",
+      "sound": "k",
+      "ipa": "k",
+      "family": "kaaf",
+      "forms": { "isolated": "ک", "initial": "کـ", "medial": "ـکـ", "final": "ـک" },
+      "example": { "word": "کتاب", "roman": "kitāb", "meaning": "book" },
+      "tip": "Note the little horizontal dash inside the stroke — that is what separates it from ل."
+    },
+    {
+      "id": "gaaf",
+      "char": "گ",
+      "name": "گاف",
+      "nameRoman": "gāf",
+      "sound": "g",
+      "ipa": "g",
+      "family": "kaaf",
+      "forms": { "isolated": "گ", "initial": "گـ", "medial": "ـگـ", "final": "ـگ" },
+      "example": { "word": "گلاب", "roman": "gulāb", "meaning": "rose" },
+      "tip": "ک with an extra stroke above — a Persian/Urdu addition to the Arabic alphabet."
+    },
+    {
+      "id": "laam",
+      "char": "ل",
+      "name": "لام",
+      "nameRoman": "lām",
+      "sound": "l",
+      "ipa": "l",
+      "family": "laam",
+      "forms": { "isolated": "ل", "initial": "لـ", "medial": "ـلـ", "final": "ـل" },
+      "example": { "word": "لال", "roman": "lāl", "meaning": "red" },
+      "tip": "No dash inside, unlike ک. With alif it forms the well-known لا ligature (lā)."
+    },
+    {
+      "id": "meem",
+      "char": "م",
+      "name": "میم",
+      "nameRoman": "mīm",
+      "sound": "m",
+      "ipa": "m",
+      "family": "meem",
+      "forms": { "isolated": "م", "initial": "مـ", "medial": "ـمـ", "final": "ـم" },
+      "example": { "word": "مکان", "roman": "makān", "meaning": "house" },
+      "tip": "A closed circle: in the middle of a word it shrinks to a small loop with a tail."
+    },
+    {
+      "id": "noon",
+      "char": "ن",
+      "name": "نون",
+      "nameRoman": "nūn",
+      "sound": "n",
+      "ipa": "n",
+      "family": "noon",
+      "forms": { "isolated": "ن", "initial": "نـ", "medial": "ـنـ", "final": "ـن" },
+      "example": { "word": "نان", "roman": "nān", "meaning": "bread (naan)" },
+      "tip": "A deep bowl with one dot above."
+    },
+    {
+      "id": "noon-ghunna",
+      "char": "ں",
+      "name": "نون غنہ",
+      "nameRoman": "nūn ghunna",
+      "sound": "ṉ (nasal)",
+      "ipa": "◌̃",
+      "family": "noon",
+      "forms": { "isolated": "ں", "initial": null, "medial": null, "final": "ـں" },
+      "example": { "word": "ہاں", "roman": "hāṉ", "meaning": "yes" },
+      "tip": "Not a full n: it nasalises the vowel before it. It only ever appears at the end of a word, so it has a final form only."
+    },
+    {
+      "id": "wao",
+      "char": "و",
+      "name": "واؤ",
+      "nameRoman": "wāo",
+      "sound": "w / v / ū / ō",
+      "ipa": "ʋ, uː, oː",
+      "family": "wao",
+      "forms": { "isolated": "و", "initial": "و", "medial": "ـو", "final": "ـو" },
+      "example": { "word": "وقت", "roman": "waqt", "meaning": "time" },
+      "tip": "Non-joining. As a consonant it is w/v; as a long vowel it is ū (as in خوب) or ō."
+    },
+    {
+      "id": "heh",
+      "char": "ہ",
+      "name": "ہے",
+      "nameRoman": "he",
+      "sound": "h",
+      "ipa": "h",
+      "family": "heh",
+      "forms": { "isolated": "ہ", "initial": "ہـ", "medial": "ـہـ", "final": "ـہ" },
+      "example": { "word": "ہوا", "roman": "hawā", "meaning": "air, wind" },
+      "tip": "The everyday h, and the usual ending of feminine nouns — گاڑی, کتابیں, راستہ."
+    },
+    {
+      "id": "do-chashmi-heh",
+      "char": "ھ",
+      "name": "دو چشمی ہے",
+      "nameRoman": "do-chashmi he",
+      "sound": "ʰ (aspiration)",
+      "ipa": "ʰ",
+      "family": "heh",
+      "forms": { "isolated": "ھ", "initial": "ھـ", "medial": "ـھـ", "final": "ـھ" },
+      "example": { "word": "ہاتھی", "roman": "hāthī", "meaning": "elephant" },
+      "tip": "Never has a sound of its own — it adds breath to the letter before it: بھ پھ تھ ٹھ جھ چھ دھ ڈھ ڑھ کھ گھ لھ مھ نھ."
+    },
+    {
+      "id": "hamza",
+      "char": "ء",
+      "name": "ہمزہ",
+      "nameRoman": "hamza",
+      "sound": "ʾ (glottal stop)",
+      "ipa": "ʔ",
+      "family": "hamza",
+      "forms": { "isolated": "ء", "initial": null, "medial": null, "final": null },
+      "example": { "word": "جزء", "roman": "juz'", "meaning": "part, volume" },
+      "tip": "Not a joining letter — a small sign that can also sit on a carrier: أ (on alif), ؤ (on wao), ئ (on ye), as in مسئلہ (masʾalah, problem)."
+    },
+    {
+      "id": "yeh",
+      "char": "ی",
+      "name": "چھوٹی یے",
+      "nameRoman": "chotī ye",
+      "sound": "y / ī",
+      "ipa": "j, iː",
+      "family": "yeh",
+      "forms": { "isolated": "ی", "initial": "یـ", "medial": "ـیـ", "final": "ـی" },
+      "example": { "word": "یار", "roman": "yār", "meaning": "friend" },
+      "tip": "Two dots below, joins both ways. As a consonant y, as a long vowel ī (as in نانی). In handwriting it drops to a bare hook."
+    },
+    {
+      "id": "bari-yeh",
+      "char": "ے",
+      "name": "بڑی یے",
+      "nameRoman": "baṛī ye",
+      "sound": "ē / ai",
+      "ipa": "eː, ɛː",
+      "family": "yeh",
+      "forms": { "isolated": "ے", "initial": null, "medial": null, "final": "ـے" },
+      "example": { "word": "لڑکے", "roman": "laṛke", "meaning": "boys" },
+      "tip": "Never joins forward and never starts a word — it is the word-final ē / ai, as in لڑکے or کہے."
+    }
+  ]
+}
